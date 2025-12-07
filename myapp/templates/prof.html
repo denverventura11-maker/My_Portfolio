@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Denver Ventura</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h2>About Me</h2>
+        <div style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap; margin-top: 2rem;">
+            <img src="{% static 'denver.jpg' %}" style="width: 120px; height: 120px; border-radius: 50%; border: 3px solid var(--secondary);" alt="Denver">
+            
+            <div style="flex: 1;">
+                <p>Hi! I'm <strong>Denver Ventura</strong>, a passionate developer based in the Philippines. I specialize in building robust back-end systems using Django and creating immersive front-end experiences.</p>
+                <br>
+                <p>I don't just write code; I design solutions. My goal is to build applications that are scalable, secure, and user-friendly.</p>
+            </div>
+        </div>
+
+        <div class="grid-box">
+            <div class="card-item">
+                <h3>Technical Skills</h3>
+                <p>Python (Django/Flask), JavaScript, HTML5/CSS3, PostgreSQL, Git, Docker, REST APIs</p>
+            </div>
+            <div class="card-item">
+                <h3>Soft Skills</h3>
+                <p>Problem Solving, Team Leadership, Project Management, Agile Methodology</p>
+            </div>
+            <div class="card-item">
+                <h3>Contact</h3>
+                <p>📧 denver.dev@email.com</p>
+                <p>📱 +63 912 345 6789</p>
+                <p>📍 Manila, Philippines</p>
+            </div>
+        </div>
+
+        <center><a href="{% url 'home' %}" class="back-link">← Back to Home</a></center>
+    </div>
+</body>
+</html>

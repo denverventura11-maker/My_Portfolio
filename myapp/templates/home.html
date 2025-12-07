@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denver Ventura | Portfolio</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="container" style="max-width: 500px; text-align: center;">
+        <div class="profile-header">
+            <img src="{% static 'denver.jpg' %}" alt="Denver Ventura" class="avatar">
+            <h1>Denver Ventura</h1>
+            <p style="color: #00f260; font-weight: bold;">Full Stack Developer</p>
+            <p>Transforming complex problems into elegant code.</p>
+        </div>
+
+        <div class="btn-container" style="flex-direction: column;">
+            <a href="{% url 'projects' %}" class="btn">🚀 Published Projects</a>
+            <a href="{% url 'achievements' %}" class="btn">🏆 My Achievements</a>
+            <a href="{% url 'profile' %}" class="btn btn-glow">👤 View Full Profile</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | Denver Ventura</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h2>🏆 Milestones & Awards</h2>
+        <p>A collection of my proudest moments in my tech journey.</p>
+
+        <div class="grid-box">
+            <div class="card-item">
+                <h3>🥇 Best Capstone Project</h3>
+                <p>Awarded for "Barangay Information System" - an automated solution for local government record keeping.</p>
+                <span class="tag">2024 University Award</span>
+            </div>
+
+            <div class="card-item">
+                <h3>🥈 Hackathon Runner-up</h3>
+                <p>CodeFest 2023. Developed a disaster response app using Python and geolocation APIs in 24 hours.</p>
+                <span class="tag">Competition</span>
+            </div>
+
+            <div class="card-item">
+                <h3>🎓 Dean's Lister</h3>
+                <p>Consistent academic excellence in Bachelor of Science in Information Technology.</p>
+                <span class="tag">Academic</span>
+            </div>
+
+            <div class="card-item">
+                <h3>📜 NCII Holder</h3>
+                <p>Computer Systems Servicing (CSS) NCII Certified.</p>
+                <span class="tag">Certification</span>
+            </div>
+        </div>
+
+        <center><a href="{% url 'home' %}" class="back-link">← Back to Home</a></center>
+    </div>
+</body>
+</html>

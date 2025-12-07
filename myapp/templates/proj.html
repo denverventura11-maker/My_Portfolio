@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Denver Ventura</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h2>🚀 Published Projects</h2>
+        <p>Here are some of the applications I've built and deployed.</p>
+
+        <div class="grid-box">
+            <div class="card-item">
+                <h3>🛒 E-Commerce Platform</h3>
+                <p>A full-featured online store with cart functionality, payment gateway integration, and admin dashboard.</p>
+                <div style="margin-top: 10px;">
+                    <span class="tag">Django</span> <span class="tag">Stripe API</span> <span class="tag">Bootstrap</span>
+                </div>
+            </div>
+
+            <div class="card-item">
+                <h3>📚 Library Management System</h3>
+                <p>Digital system for tracking book loans, fines, and student records with QR code scanning.</p>
+                <div style="margin-top: 10px;">
+                    <span class="tag">Python</span> <span class="tag">SQL</span> <span class="tag">HTMX</span>
+                </div>
+            </div>
+
+            <div class="card-item">
+                <h3>🏥 Clinic Appointment App</h3>
+                <p>Web app for scheduling doctor appointments and managing patient history securely.</p>
+                <div style="margin-top: 10px;">
+                    <span class="tag">Django REST Framework</span> <span class="tag">React</span>
+                </div>
+            </div>
+
+            <div class="card-item">
+                <h3>🌐 This Portfolio</h3>
+                <p>You are looking at it! Built with Django using dynamic templates and deployed on Render.</p>
+                <div style="margin-top: 10px;">
+                    <span class="tag">Django</span> <span class="tag">Glassmorphism</span>
+                </div>
+            </div>
+        </div>
+
+        <center><a href="{% url 'home' %}" class="back-link">← Back to Home</a></center>
+    </div>
+</body>
+</html>
